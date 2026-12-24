@@ -1,0 +1,80 @@
+{
+  "challenges": [
+    {
+      "id": 1,
+      "question": "¿Cuál es el tipo de dato correcto para almacenar números enteros en Python?",
+      "options": ["int", "integer", "number", "whole"],
+      "correct": 0,
+      "explanation": "En Python, `int` es el tipo built-in para números enteros."
+    },
+    {
+      "id": 2,
+      "question": "¿Cuál de los siguientes bucles imprimirá los números del 0 al 4?",
+      "options": [
+        "for i in range(5): print(i)",
+        "for i in range(4): print(i)",
+        "while i < 5: print(i)",
+        "for i in range(1, 5): print(i)"
+      ],
+      "correct": 0,
+      "explanation": "range(5) genera los números 0, 1, 2, 3, 4."
+    },
+    {
+      "id": 3,
+      "question": "¿Cuál es la salida de: print(2 ** 3)?",
+      "options": ["5", "6", "8", "9"],
+      "correct": 2,
+      "explanation": "2 ** 3 es 2 elevado a la 3 = 8."
+    },
+    {
+      "id": 4,
+      "question": "¿Cuál de las siguientes es la forma correcta de definir una función en Python?",
+      "options": [
+        "def my_function():",
+        "function my_function():",
+        "def my_function(x):",
+        "Both A and C"
+      ],
+      "correct": 3,
+      "explanation": "Ambas definiciones son correctas: def my_function() y def my_function(x)."
+    },
+    {
+      "id": 5,
+      "question": "¿Cuál de las siguientes estructuras de control tiene un error sintáctico?",
+      "options": [
+        "if x > 0: print('positivo')",
+        "if x > 0:\n    print('positivo')",
+        "if x > 0:\nprint('positivo')",
+        "if x > 0: print('positivo') else: print('negativo')"
+      ],
+      "correct": 2,
+      "explanation": "La opción 2 tiene un error: el cuerpo del `if` debe estar indentado."
+    },
+    {
+      "id": 6,
+      "question": "¿Cuál es el resultado de: len('hola')?",
+      "options": ["3", "4", "5", "error"],
+      "correct": 1,
+      "explanation": "'hola' tiene 4 caracteres: h, o, l, a."
+    },
+    {
+      "id": 7,
+      "question": "¿Cuál de las siguientes es una forma correcta de crear un diccionario en Python?",
+      "options": [
+        "dict = {1: 'uno', 2: 'dos'}",
+        "dict = (1: 'uno', 2: 'dos')",
+        "dict = [1: 'uno', 2: 'dos']",
+        "dict = {1, 'uno', 2, 'dos'}"
+      ],
+      "correct": 0,
+      "explanation": "Los diccionarios en Python se crean con llaves y par clave:valor."
+    },
+    {
+      "id": 8,
+      "question": "¿Cuál es el resultado de: print(type(True))?",
+      "options": ["<class 'bool'>", "<class 'int'>", "<class 'boolean'>", "error"],
+      "correct": 0,
+      "explanation": "En Python, `True` es un booleano, pero `bool` es un subtipo de `int`."
+    }
+  ]
+}

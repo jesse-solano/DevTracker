@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DevTracker</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header class="hero">
+        <p class="eyebrow">Bitácora local</p>
+        <h1>DevTracker</h1>
+        <p class="lede">Registra tu práctica de fundamentos de Python y mantén la racha.</p>
+        <div class="mode-toggle" id="mode-toggle">
+          <button class="mode-btn" data-mode="free" onclick="setMode(this)">Modo Libre</button>
+          <button class="mode-btn" data-mode="gamified" onclick="setMode(this)">Modo Gamificado</button>
+        </div>
+      </header>
+
+      <section class="streak-card" aria-live="polite">
+        <p class="streak-label">Racha actual</p>
+        <p class="streak-value"><span id="streak-count">0</span> días</p>
+        <p class="streak-status" id="streak-status">Cargando…</p>
+      </section>
+
+      <section class="panel" id="panel-free">
+        <h2>Registrar sesión</h2>
+        <form id="session-form">
+          <label>
+            Tema
+            <input id="topic" name="topic" type="text" required maxlength="120" placeholder="Listas, funciones, clases…" />
+          </label>
+          <div class="row">
+            <label>
+              Minutos
+              <input id="minutes" name="minutes" type="number" min="1" step="1" required />
+            </label>
+            <label>
+              Fecha
+              <input id="date" name="date" type="date" required />
+            </label>
+          </div>
+          <label>
+            Notas (Markdown)
+            <textarea id="notes" name="notes" rows="3" placeholder="Qué repasaste o qué se trabó."></textarea>
+          </label>
+          <p class="form-message" id="form-message" role="status"></p>
+          <button type="submit">Guardar sesión</button>
+        </form>
+      </section>
+
+      <section class="panel" id="panel-gamified" style="display: none;">
+        <h2>Desafío del Día</h2>
+        <div class="challenge-card">
+          <p class="challenge-question" id="challenge-question"></p>
+          <div class="challenge-options" id="challenge-options"></div>
+          <button class="challenge-btn" id="challenge-answer" onclick="submitChallengeAnswer()">Responder y Registrar</button>
+          <p class="challenge-explanation" id="challenge-explanation"></p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Minutos esta semana</h2>
+        <div class="chart" id="week-chart" aria-label="Minutos estudiados por día"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Bitácora</h2>
+        <ul class="log" id="session-log"></ul>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>

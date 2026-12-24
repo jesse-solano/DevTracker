@@ -1,0 +1,250 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f3ee;
+  --ink: #1c1917;
+  --muted: #6b645c;
+  --card: #fffcf8;
+  --line: #e4ddd4;
+  --accent: #c45c26;
+  --ok: #2f6f4e;
+  --err: #9b2c2c;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.page {
+  width: min(720px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 3rem;
+}
+
+.hero h1 {
+  margin: 0.15rem 0 0.4rem;
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  letter-spacing: -0.03em;
+}
+
+.eyebrow,
+.lede,
+.streak-label,
+.streak-status,
+.form-message {
+  color: var(--muted);
+}
+
+.lede {
+  margin: 0;
+  max-width: 36rem;
+}
+
+.streak-card,
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.15rem 1.2rem;
+  margin-top: 1rem;
+}
+
+.streak-card {
+  text-align: center;
+}
+
+.streak-label {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+}
+
+.streak-value {
+  margin: 0.2rem 0;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+.streak-value span {
+  color: var(--accent);
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+}
+
+form,
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+form {
+  gap: 0.85rem;
+}
+
+input,
+textarea,
+button {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  padding: 0.65rem 0.75rem;
+  background: #fff;
+  color: var(--ink);
+}
+
+button {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.form-message {
+  min-height: 1.2em;
+  margin: 0;
+}
+
+.form-message.ok {
+  color: var(--ok);
+}
+
+.form-message.err {
+  color: var(--err);
+}
+
+.chart {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  align-items: end;
+  min-height: 140px;
+}
+
+.bar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.bar-fill {
+  width: 100%;
+  max-width: 36px;
+  height: var(--h, 8px);
+  background: var(--accent);
+  border-radius: 8px 8px 4px 4px;
+  opacity: 0.9;
+}
+
+.bar-fill.is-empty {
+  background: var(--line);
+}
+
+.bar small,
+.log time,
+.log p {
+  color: var(--muted);
+}
+
+.bar small {
+  font-size: 0.7rem;
+}
+
+.log {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.log li {
+  border-top: 1px solid var(--line);
+  padding-top: 0.75rem;
+}
+
+.log li:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.log h3 {
+  margin: 0.15rem 0;
+  font-size: 1rem;
+}
+
+.log p {
+  margin: 0.2rem 0 0;
+  white-space: pre-wrap;
+}
+
+.empty {
+  color: var(--muted);
+  margin: 0;
+}
+
+.mode-toggle {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.mode-btn,
+.challenge-option {
+  background: #fff;
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.mode-btn.active,
+.challenge-option.selected {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+
+.challenge-card,
+.challenge-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.challenge-question {
+  font-weight: 600;
+  white-space: pre-wrap;
+}
+
+.challenge-explanation {
+  color: var(--muted);
+  min-height: 1.2em;
+}
+
+@media (max-width: 560px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+}
